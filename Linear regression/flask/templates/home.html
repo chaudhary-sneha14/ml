@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Algeria Forest Fire Prediction</title>
+</head>
+<body>
+  <h2>Algeria Forest Fire Prediction</h2>
+  <form action="{{url_for('predict_datapoint')}}" method="post">
+    <label>Temperature (°C):</label>
+    <input type="number" name="Temperature" step="0.1" required><br><br>
+
+    <label>Relative Humidity (%):</label>
+    <input type="number" name="RH" step="0.1" required><br><br>
+
+    <label>Wind Speed (km/h):</label>
+    <input type="number" name="Ws" step="0.1" required><br><br>
+
+    <label>Rain (mm):</label>
+    <input type="number" name="Rain" step="0.1" required><br><br>
+
+    <label>FFMC:</label>
+    <input type="number" name="FFMC" step="0.1" required><br><br>
+
+    <label>DMC:</label>
+    <input type="number" name="DMC" step="0.1" required><br><br>
+
+    <label>ISI:</label>
+    <input type="number" name="ISI" step="0.1" required><br><br>
+
+    <label>Classes:</label>
+    <input type="text" name="Classes" required><br><br>
+
+    <label>Region:</label>
+    <input type="text" name="Region" required><br><br>
+    
+
+    <button type="submit">Predict</button>
+  </form>
+  <h2>
+    The FWI prediction is {{results}}
+  </h2>
+  
+</body>
+</html>
